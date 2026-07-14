@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Inventory Manager — Prototype</title>
+<style>
+  :root {
+    --bg: #0f172a; --panel: #1e293b; --panel-2: #273449; --line: #334155;
+    --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --accent-ink: #0c4a6e;
+    --ok: #34d399; --warn: #fbbf24; --danger: #f87171; --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); font-size: 14px; }
+  header.appbar { display: flex; align-items: center; gap: 12px; padding: 14px 20px; background: var(--panel); border-bottom: 1px solid var(--line); }
+  header.appbar h1 { font-size: 16px; margin: 0; font-weight: 600; }
+  header.appbar .badge { font-size: 11px; color: var(--muted); background: var(--panel-2); padding: 3px 8px; border-radius: 20px; border: 1px solid var(--line); }
+  header.appbar .spacer { flex: 1; }
+  header.appbar .sheet-link { color: var(--accent); font-size: 12px; text-decoration: none; }
+  header.appbar .sheet-link:hover { text-decoration: underline; }
+
+  nav.tabs { display: flex; gap: 4px; padding: 0 20px; background: var(--panel); border-bottom: 1px solid var(--line); }
+  nav.tabs button { background: none; border: none; color: var(--muted); padding: 12px 16px; cursor: pointer; font-size: 14px; border-bottom: 2px solid transparent; }
+  nav.tabs button:hover { color: var(--text); }
+  nav.tabs button.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+  main { padding: 20px; max-width: 1180px; margin: 0 auto; }
+  .view { display: none; }
+  .view.active { display: block; }
+
+  .toolbar { display: flex; gap: 10px; align-items: center; margin-bottom: 14px; flex-wrap: wrap; }
+  .toolbar .spacer { flex: 1; }
+
+  input, select, textarea { background: var(--panel-2); border: 1px solid var(--line); color: var(--text); padding: 8px 10px; border-radius: 8px; font-size: 14px; font-family: inherit; }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent); }
+  input[type="search"] { min-width: 220px; }
+
+  button.btn { background: var(--accent); color: var(--accent-ink); border: none; font-weight: 600; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 14px; }
+  button.btn:hover { filter: brightness(1.08); }
+  button.btn.ghost { background: var(--panel-2); color: var(--text); border: 1px solid var(--line); font-weight: 500; }
+  button.btn.danger { background: var(--danger); color: #450a0a; }
+  button.btn.sm { padding: 5px 10px; font-size: 12px; }
+
+  table { width: 100%; border-collapse: collapse; background: var(--panel); }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); background: var(--panel-2); position: sticky; top: 0; z-index: 1; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.low td { background: rgba(248,113,113,0.08); }
+  .table-wrap { max-height: 60vh; overflow: auto; border-radius: var(--radius); border: 1px solid var(--line); }
+
+  .pill { display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 11px; font-weight: 600; }
+  .pill.ok { background: rgba(52,211,153,0.15); color: var(--ok); }
+  .pill.low { background: rgba(248,113,113,0.18); color: var(--danger); }
+
+  /* per-category colored chips */
+  .chip { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 11px; margin: 2px 3px 2px 0; border: 1px solid transparent; white-space: nowrap; }
+  .chip .sub { opacity: 0.75; }
+  .chip.room        { background: rgba(56,189,248,0.14); color: #7dd3fc; border-color: rgba(56,189,248,0.3); }
+  .chip.breakfast   { background: rgba(251,191,36,0.14); color: #fcd34d; border-color: rgba(251,191,36,0.3); }
+  .chip.housekeeping{ background: rgba(52,211,153,0.14); color: #6ee7b7; border-color: rgba(52,211,153,0.3); }
+  .chip.laundry     { background: rgba(167,139,250,0.16); color: #c4b5fd; border-color: rgba(167,139,250,0.3); }
+  .chip.frontlobby  { background: rgba(244,114,182,0.14); color: #f9a8d4; border-color: rgba(244,114,182,0.3); }
+
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+  .field label { font-size: 12px; color: var(--muted); }
+  .field-row { display: flex; gap: 12px; }
+  .field-row .field { flex: 1; }
+
+  .kpis { display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap; }
+  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; min-width: 120px; }
+  .kpi .n { font-size: 24px; font-weight: 700; }
+  .kpi .l { font-size: 12px; color: var(--muted); }
+  .kpi.danger .n { color: var(--danger); }
+
+  .stepper { display: flex; align-items: center; }
+  .stepper input { width: 74px; text-align: center; border-radius: 0; }
+  .stepper button { width: 34px; height: 36px; background: var(--panel-2); border: 1px solid var(--line); color: var(--text); cursor: pointer; font-size: 18px; }
+  .stepper button:first-child { border-radius: 8px 0 0 8px; }
+  .stepper button:last-child { border-radius: 0 8px 8px 0; }
+
+  .log-entry { padding: 10px 14px; border-bottom: 1px solid var(--line); display: flex; gap: 10px; align-items: flex-start; }
+  .log-entry:last-child { border-bottom: none; }
+  .log-entry .ts { color: var(--muted); font-size: 12px; min-width: 140px; }
+  .tag { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 4px; min-width: 44px; text-align: center; }
+  .tag.IN { background: rgba(52,211,153,0.15); color: var(--ok); }
+  .tag.OUT { background: rgba(251,191,36,0.15); color: var(--warn); }
+  .tag.ALERT { background: rgba(248,113,113,0.18); color: var(--danger); }
+
+  .empty { color: var(--muted); text-align: center; padding: 40px; }
+  .hint { color: var(--muted); font-size: 12px; margin-top: 4px; }
+  .section-title { font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin: 0 0 12px; }
+
+  .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.6); display: none; align-items: center; justify-content: center; }
+  .modal-backdrop.open { display: flex; }
+  .modal { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; width: 520px; max-width: 92vw; max-height: 90vh; overflow: auto; }
+  .modal h3 { margin: 0 0 16px; }
+  .modal .actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 8px; }
+  .tag-row { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+  .tag-row select { flex: 1; }
+  .tag-row button { width: 34px; height: 36px; flex: none; }
+
+  #toasts { position: fixed; bottom: 20px; right: 20px; display: flex; flex-direction: column; gap: 8px; z-index: 100; }
+  .toast { background: var(--panel-2); border: 1px solid var(--line); border-left: 3px solid var(--accent); padding: 12px 16px; border-radius: 8px; max-width: 360px; animation: slidein 0.2s ease; }
+  .toast.danger { border-left-color: var(--danger); }
+  .toast.ok { border-left-color: var(--ok); }
+  .toast .t { font-weight: 600; margin-bottom: 2px; }
+  .toast .b { font-size: 12px; color: var(--muted); }
+  @keyframes slidein { from { transform: translateX(20px); opacity: 0; } to { transform: none; opacity: 1; } }
+</style>
+</head>
+<body>
+<header class="appbar">
+  <h1>📦 Inventory Manager</h1>
+  <span class="badge">PROTOTYPE · hotel supplies</span>
+  <div class="spacer"></div>
+  <a class="sheet-link" href="https://docs.google.com/spreadsheets/d/10AFLwIW-zn4tTe8MlH69rvSf7Qt62mFbChcQzNArvlQ/edit" target="_blank">Backing Google Sheet ↗</a>
+</header>
+
+<nav class="tabs">
+  <button data-tab="masterlist" class="active">Masterlist</button>
+  <button data-tab="checkinout">Check In / Out</button>
+  <button data-tab="activity">Activity &amp; Alerts</button>
+  <button data-tab="settings">Settings</button>
+</nav>
+
+<main>
+  <!-- MASTERLIST -->
+  <section class="view active" id="masterlist">
+    <div class="kpis" id="kpis"></div>
+    <div class="toolbar">
+      <input type="search" id="searchBox" placeholder="Search item or supplier…" />
+      <select id="catFilter"><option value="">All categories</option></select>
+      <select id="subFilter"><option value="">All sub-categories</option></select>
+      <label style="display:flex;align-items:center;gap:6px;color:var(--muted);font-size:13px;">
+        <input type="checkbox" id="lowOnly" style="width:auto;" /> Low stock only
+      </label>
+      <div class="spacer"></div>
+      <button class="btn ghost sm" id="resetBtn">Reset to sheet data</button>
+      <button class="btn" id="addItemBtn">+ Add item</button>
+    </div>
+    <div class="table-wrap">
+      <table id="itemsTable">
+        <thead>
+          <tr>
+            <th style="width:26%">Item</th><th>Supplier</th><th style="width:30%">Categories</th>
+            <th class="num">On hand</th><th class="num">Min</th><th>Status</th><th></th>
+          </tr>
+        </thead>
+        <tbody id="itemsBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- CHECK IN / OUT -->
+  <section class="view" id="checkinout">
+    <div class="card" style="max-width:580px;margin:0 auto;">
+      <p class="section-title">Record a stock movement</p>
+      <div class="field"><label>Item</label><select id="cioItem"></select></div>
+      <div class="field-row">
+        <div class="field">
+          <label>Quantity</label>
+          <div class="stepper">
+            <button type="button" id="qtyMinus">−</button>
+            <input type="number" id="cioQty" value="1" min="0.5" step="0.5" />
+            <button type="button" id="qtyPlus">+</button>
+          </div>
+        </div>
+        <div class="field"><label>Current on hand</label><input type="text" id="cioCurrent" readonly /></div>
+      </div>
+      <div class="field"><label>Person / reference (optional)</label><input type="text" id="cioUser" placeholder="e.g. Front desk — restock" /></div>
+      <div class="field"><label>Note (optional)</label><input type="text" id="cioNote" placeholder="Reason for movement" /></div>
+      <div class="field-row" style="margin-top:6px;">
+        <button class="btn" id="checkInBtn" style="flex:1;background:var(--ok);color:#052e16;">⬇ Check In</button>
+        <button class="btn" id="checkOutBtn" style="flex:1;background:var(--warn);color:#452c02;">⬆ Check Out</button>
+      </div>
+      <p class="hint">Check-out is blocked if it would drop stock below zero. Crossing below the minimum triggers a low-stock email alert.</p>
+    </div>
+  </section>
+
+  <!-- ACTIVITY -->
+  <section class="view" id="activity">
+    <p class="section-title">Transaction &amp; alert log (most recent first)</p>
+    <div class="card" style="padding:0;"><div id="logBody"></div></div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section class="view" id="settings">
+    <div class="grid-2">
+      <div class="card">
+        <p class="section-title">Google Sheet</p>
+        <div class="field"><label>Spreadsheet ID</label><input type="text" id="setSheetId" value="10AFLwIW-zn4tTe8MlH69rvSf7Qt62mFbChcQzNArvlQ" /><p class="hint">Source of truth. In the real app, auth is OAuth (user login).</p></div>
+        <div class="field"><label>Inventory tab</label><input type="text" id="setInvTab" value="Inventory" /></div>
+      </div>
+      <div class="card">
+        <p class="section-title">Gmail low-stock alerts</p>
+        <div class="field"><label>Enable alerts</label><select id="setAlertEnabled"><option value="yes">Enabled</option><option value="no">Disabled</option></select></div>
+        <div class="field"><label>Sender Gmail address</label><input type="email" id="setSender" placeholder="you@gmail.com" /></div>
+        <div class="field"><label>App password (16 chars)</label><input type="password" id="setAppPw" placeholder="xxxx xxxx xxxx xxxx" /><p class="hint">Requires 2-Step Verification. Generated at myaccount.google.com/apppasswords.</p></div>
+        <div class="field"><label>Recipient(s), comma-separated</label><input type="text" id="setRecipients" placeholder="alerts@example.com" /></div>
+        <div class="toolbar" style="margin:0;">
+          <button class="btn ghost sm" id="testEmailBtn">Send test alert</button>
+          <button class="btn sm" id="saveSettingsBtn">Save settings</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Add/Edit modal -->
+<div class="modal-backdrop" id="itemModal">
+  <div class="modal">
+    <h3 id="modalTitle">Add item</h3>
+    <div class="field"><label>Item name *</label><input type="text" id="mName" /></div>
+    <div class="field-row">
+      <div class="field"><label>Supplier</label><input type="text" id="mSupplier" placeholder="Amtex, Sams/Walmart…" /></div>
+      <div class="field"><label>Supplier code</label><input type="text" id="mCode" /></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label>Unit</label><input type="text" id="mUnit" placeholder="boxes, cases, singles…" /></div>
+      <div class="field"><label>Quantity on hand</label><input type="number" id="mQty" value="0" min="0" step="0.5" /></div>
+      <div class="field"><label>Minimum level</label><input type="number" id="mMin" value="1" min="0" step="0.5" /></div>
+    </div>
+    <div class="field">
+      <label>Categories (an item can belong to several)</label>
+      <div id="tagRows"></div>
+      <button class="btn ghost sm" id="addTagBtn" style="align-self:flex-start;margin-top:2px;">+ Add category</button>
+    </div>
+    <div class="field"><label>Notes</label><input type="text" id="mNotes" /></div>
+    <div class="actions">
+      <button class="btn ghost" id="modalCancel">Cancel</button>
+      <button class="btn" id="modalSave">Save</button>
+    </div>
+  </div>
+</div>
+
+<div id="toasts"></div>
+
+<!-- Real inventory + taxonomy generated from the shared Google Sheet CSV. -->
+<script src="data.js"></script>
+<script>
+// ---------------------------------------------------------------------------
+// Prototype data layer — localStorage stands in for the Google Sheet.
+// Model: item.tags = [{cat, sub}], many-to-many. Keyed by item name.
+// TAXONOMY (from data.js) = { category: [sub, ...] }.
+// ---------------------------------------------------------------------------
+const STORE = { items: 'inv4_items', log: 'inv4_log', settings: 'inv4_settings' };
+const CAT_CLASS = { 'room':'room','breakfast':'breakfast','housekeeping':'housekeeping','laundry':'laundry','front lobby':'frontlobby' };
+
+function load(key, fb) { try { return JSON.parse(localStorage.getItem(key)) ?? fb; } catch { return fb; } }
+function save(key, v) { localStorage.setItem(key, JSON.stringify(v)); }
+
+let items = load(STORE.items, null);
+if (!items) { items = JSON.parse(JSON.stringify(SAMPLE)); save(STORE.items, items); }
+let logs = load(STORE.log, []);
+let settings = load(STORE.settings, {
+  sheetId: '10AFLwIW-zn4tTe8MlH69rvSf7Qt62mFbChcQzNArvlQ',
+  invTab: 'Inventory', alertEnabled: 'yes', sender: '', appPw: '', recipients: '',
+});
+
+// ---- helpers --------------------------------------------------------------
+function nowStamp() { const d=new Date(),p=n=>String(n).padStart(2,'0');
+  return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`; }
+function findItem(name) { return items.find(i => i.name.toLowerCase() === (name||'').toLowerCase()); }
+function isLow(i) { return Number(i.qty) < Number(i.min); }
+function topCats() { return Object.keys(TAXONOMY); }
+function catLabel(c) { return c.replace(/\b\w/g, m => m.toUpperCase()); }
+function itemCats(i) { return [...new Set((i.tags||[]).map(t => t.cat))]; }
+
+function toast(title, body, kind='') {
+  const el = document.createElement('div'); el.className = 'toast ' + kind;
+  el.innerHTML = `<div class="t">${title}</div>${body?`<div class="b">${body}</div>`:''}`;
+  document.getElementById('toasts').appendChild(el); setTimeout(() => el.remove(), 5000);
+}
+function addLog(e) { logs.unshift({ ts: nowStamp(), ...e }); save(STORE.log, logs); }
+
+function sendLowStockAlert(item) {
+  if (settings.alertEnabled !== 'yes') return;
+  const to = settings.recipients || '(no recipient configured)';
+  addLog({ type:'ALERT', name:item.name, detail:`Low-stock email → ${to}: ${item.qty} ${item.unit||''} on hand (min ${item.min})` });
+  toast('📧 Low-stock alert sent', `${item.name} at ${item.qty} (min ${item.min}) — email to ${to}`, 'danger');
+}
+
+function chipHtml(t) {
+  const cls = CAT_CLASS[t.cat] || 'room';
+  return `<span class="chip ${cls}">${t.cat}${t.sub?` <span class="sub">› ${t.sub}</span>`:''}</span>`;
+}
+
+// ---- rendering ------------------------------------------------------------
+function renderKpis() {
+  const low = items.filter(isLow).length;
+  document.getElementById('kpis').innerHTML = `
+    <div class="kpi"><div class="n">${items.length}</div><div class="l">Distinct items</div></div>
+    <div class="kpi"><div class="n">${topCats().length}</div><div class="l">Categories</div></div>
+    <div class="kpi ${low?'danger':''}"><div class="n">${low}</div><div class="l">Below minimum</div></div>`;
+}
+
+function renderFilters() {
+  const catSel = document.getElementById('catFilter'), cur = catSel.value;
+  catSel.innerHTML = '<option value="">All categories</option>' +
+    topCats().map(c => `<option value="${c}">${catLabel(c)}</option>`).join('');
+  catSel.value = cur;
+  renderSubFilter();
+}
+function renderSubFilter() {
+  const cat = document.getElementById('catFilter').value;
+  const subSel = document.getElementById('subFilter'), cur = subSel.value;
+  const subs = cat ? (TAXONOMY[cat] || []) : [];
+  subSel.innerHTML = '<option value="">All sub-categories</option>' +
+    subs.map(s => `<option value="${s}">${s}</option>`).join('');
+  subSel.disabled = !cat;
+  subSel.value = subs.includes(cur) ? cur : '';
+}
+
+function renderTable() {
+  const q = document.getElementById('searchBox').value.toLowerCase();
+  const cat = document.getElementById('catFilter').value;
+  const sub = document.getElementById('subFilter').value;
+  const lowOnly = document.getElementById('lowOnly').checked;
+  const body = document.getElementById('itemsBody');
+  const rows = items.filter(i => {
+    if (!(i.name.toLowerCase().includes(q) || (i.supplier||'').toLowerCase().includes(q))) return false;
+    if (cat && !(i.tags||[]).some(t => t.cat === cat && (!sub || t.sub === sub))) return false;
+    if (lowOnly && !isLow(i)) return false;
+    return true;
+  });
+  if (!rows.length) { body.innerHTML = `<tr><td colspan="7" class="empty">No matching items.</td></tr>`; return; }
+  body.innerHTML = rows.map(i => `
+    <tr class="${isLow(i)?'low':''}">
+      <td><strong>${i.name}</strong>${i.notes?`<br><span style="color:var(--muted);font-size:12px">${i.notes}</span>`:''}</td>
+      <td>${i.supplier||'—'}</td>
+      <td>${(i.tags||[]).length ? i.tags.map(chipHtml).join('') : '—'}</td>
+      <td class="num">${i.qty} ${i.unit||''}</td>
+      <td class="num">${i.min}</td>
+      <td>${isLow(i)?'<span class="pill low">LOW</span>':'<span class="pill ok">OK</span>'}</td>
+      <td class="num" style="white-space:nowrap">
+        <button class="btn ghost sm" data-edit="${encodeURIComponent(i.name)}">Edit</button>
+        <button class="btn danger sm" data-del="${encodeURIComponent(i.name)}">Del</button>
+      </td>
+    </tr>`).join('');
+}
+
+function renderCioSelect() {
+  const sel = document.getElementById('cioItem'), prev = sel.value;
+  sel.innerHTML = [...items].sort((a,b)=>a.name.localeCompare(b.name))
+    .map(i => `<option value="${encodeURIComponent(i.name)}">${i.name} — ${i.qty} ${i.unit||''}${isLow(i)?' ⚠':''}</option>`).join('');
+  if (prev && findItem(decodeURIComponent(prev))) sel.value = prev;
+  updateCioCurrent();
+}
+function updateCioCurrent() {
+  const sel = document.getElementById('cioItem');
+  const i = sel.value ? findItem(decodeURIComponent(sel.value)) : null;
+  document.getElementById('cioCurrent').value = i ? `${i.qty} ${i.unit||''} (min ${i.min})` : '—';
+}
+
+function renderLog() {
+  const body = document.getElementById('logBody');
+  if (!logs.length) { body.innerHTML = `<div class="empty">No activity yet.</div>`; return; }
+  body.innerHTML = logs.slice(0,300).map(l => {
+    const detail = l.type==='ALERT' ? l.detail
+      : `${l.type==='IN'?'+':'−'}${l.change} → ${l.newQty} on hand`+(l.user?` · ${l.user}`:'')+(l.note?` · ${l.note}`:'');
+    return `<div class="log-entry"><span class="ts">${l.ts}</span><span class="tag ${l.type}">${l.type}</span>
+      <div><strong>${l.name}</strong><br><span style="color:var(--muted);font-size:13px">${detail}</span></div></div>`;
+  }).join('');
+}
+
+function renderAll() { renderKpis(); renderFilters(); renderTable(); renderCioSelect(); renderLog(); }
+
+// ---- stock movement -------------------------------------------------------
+function adjustQuantity(name, delta, user, note) {
+  const item = findItem(name); if (!item) return;
+  const newQty = Number(item.qty) + delta;
+  if (newQty < 0) { toast('Not enough stock', `Only ${item.qty} ${item.unit||'units'} of ${item.name} on hand.`, 'danger'); return; }
+  const wasLow = isLow(item);
+  item.qty = newQty; save(STORE.items, items);
+  addLog({ type: delta>=0?'IN':'OUT', name:item.name, change:Math.abs(delta), newQty, user, note });
+  if (isLow(item) && !wasLow) sendLowStockAlert(item);
+  toast(delta>=0?'✅ Checked in':'✅ Checked out', `${item.name}: ${Math.abs(delta)} ${item.unit||''} → ${newQty} on hand`, 'ok');
+  renderAll();
+}
+
+// ---- tabs -----------------------------------------------------------------
+document.querySelectorAll('nav.tabs button').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('nav.tabs button').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+    btn.classList.add('active'); document.getElementById(btn.dataset.tab).classList.add('active');
+  };
+});
+
+// ---- masterlist events ----------------------------------------------------
+document.getElementById('searchBox').oninput = renderTable;
+document.getElementById('catFilter').onchange = () => { renderSubFilter(); renderTable(); };
+document.getElementById('subFilter').onchange = renderTable;
+document.getElementById('lowOnly').onchange = renderTable;
+document.getElementById('resetBtn').onclick = () => {
+  if (!confirm('Reset all items and logs back to the original sheet data?')) return;
+  items = JSON.parse(JSON.stringify(SAMPLE)); logs = [];
+  save(STORE.items, items); save(STORE.log, logs); renderAll();
+  toast('Reset complete', `${items.length} items reloaded from sheet.`, 'ok');
+};
+document.getElementById('addItemBtn').onclick = () => openModal();
+document.getElementById('itemsBody').onclick = (e) => {
+  const edit = e.target.dataset.edit, del = e.target.dataset.del;
+  if (edit) openModal(findItem(decodeURIComponent(edit)));
+  if (del) { const name = decodeURIComponent(del);
+    if (confirm(`Delete "${name}"?`)) { items = items.filter(i => i.name !== name); save(STORE.items, items); renderAll(); } }
+};
+
+// ---- modal + tag editor ---------------------------------------------------
+let editingName = null;
+
+function tagRowHtml(cat='', sub='') {
+  const catOpts = ['<option value="">— category —</option>']
+    .concat(topCats().map(c => `<option value="${c}" ${c===cat?'selected':''}>${catLabel(c)}</option>`)).join('');
+  const subs = cat ? (TAXONOMY[cat]||[]) : [];
+  const subOpts = ['<option value="">(no sub-category)</option>']
+    .concat(subs.map(s => `<option value="${s}" ${s===sub?'selected':''}>${s}</option>`)).join('');
+  return `<div class="tag-row">
+    <select class="tr-cat">${catOpts}</select>
+    <select class="tr-sub" ${cat?'':'disabled'}>${subOpts}</select>
+    <button class="btn ghost tr-del" title="Remove">✕</button>
+  </div>`;
+}
+function bindTagRow(row) {
+  const catSel = row.querySelector('.tr-cat'), subSel = row.querySelector('.tr-sub');
+  catSel.onchange = () => {
+    const subs = catSel.value ? (TAXONOMY[catSel.value]||[]) : [];
+    subSel.innerHTML = '<option value="">(no sub-category)</option>' + subs.map(s => `<option value="${s}">${s}</option>`).join('');
+    subSel.disabled = !catSel.value;
+  };
+  row.querySelector('.tr-del').onclick = () => row.remove();
+}
+function addTagRow(cat='', sub='') {
+  const wrap = document.getElementById('tagRows');
+  wrap.insertAdjacentHTML('beforeend', tagRowHtml(cat, sub));
+  bindTagRow(wrap.lastElementChild);
+}
+document.getElementById('addTagBtn').onclick = () => addTagRow();
+
+function openModal(item) {
+  editingName = item ? item.name : null;
+  document.getElementById('modalTitle').textContent = item ? 'Edit item' : 'Add item';
+  document.getElementById('mName').value = item ? item.name : '';
+  document.getElementById('mName').disabled = !!item;
+  document.getElementById('mSupplier').value = item ? (item.supplier||'') : '';
+  document.getElementById('mCode').value = item ? (item.code||'') : '';
+  document.getElementById('mUnit').value = item ? (item.unit||'') : '';
+  document.getElementById('mQty').value = item ? item.qty : 0;
+  document.getElementById('mMin').value = item ? item.min : 1;
+  document.getElementById('mNotes').value = item ? (item.notes||'') : '';
+  const wrap = document.getElementById('tagRows'); wrap.innerHTML = '';
+  const tags = (item && item.tags && item.tags.length) ? item.tags : [{cat:'',sub:''}];
+  tags.forEach(t => addTagRow(t.cat, t.sub));
+  document.getElementById('itemModal').classList.add('open');
+}
+document.getElementById('modalCancel').onclick = () => document.getElementById('itemModal').classList.remove('open');
+document.getElementById('modalSave').onclick = () => {
+  const name = document.getElementById('mName').value.trim();
+  if (!name) { toast('Item name is required', '', 'danger'); return; }
+  // collect tags (dedupe, drop empty category)
+  const seen = new Set(), tags = [];
+  document.querySelectorAll('#tagRows .tag-row').forEach(r => {
+    const cat = r.querySelector('.tr-cat').value, sub = r.querySelector('.tr-sub').value;
+    if (!cat) return;
+    const key = cat+'|'+sub; if (seen.has(key)) return; seen.add(key);
+    tags.push({ cat, sub });
+  });
+  const data = {
+    name,
+    supplier: document.getElementById('mSupplier').value.trim(),
+    code: document.getElementById('mCode').value.trim(),
+    unit: document.getElementById('mUnit').value.trim(),
+    qty: Number(document.getElementById('mQty').value) || 0,
+    min: Number(document.getElementById('mMin').value) || 0,
+    notes: document.getElementById('mNotes').value.trim(),
+    tags,
+  };
+  if (editingName) { Object.assign(findItem(editingName), data); }
+  else { if (findItem(name)) { toast('An item with that name already exists', '', 'danger'); return; } items.push(data); }
+  save(STORE.items, items);
+  document.getElementById('itemModal').classList.remove('open');
+  renderAll();
+  toast('Saved', `${name} written to sheet.`, 'ok');
+};
+
+// ---- check in/out events --------------------------------------------------
+document.getElementById('cioItem').onchange = updateCioCurrent;
+document.getElementById('qtyMinus').onclick = () => { const el=document.getElementById('cioQty'); el.value = Math.max(0.5, Number(el.value)-1); };
+document.getElementById('qtyPlus').onclick = () => { const el=document.getElementById('cioQty'); el.value = Number(el.value)+1; };
+function doMovement(sign) {
+  const sel = document.getElementById('cioItem');
+  if (!sel.value) { toast('No item selected', 'Add an item first.', 'danger'); return; }
+  const qty = Math.max(0.5, Number(document.getElementById('cioQty').value) || 1);
+  adjustQuantity(decodeURIComponent(sel.value), sign*qty,
+    document.getElementById('cioUser').value.trim(), document.getElementById('cioNote').value.trim());
+  document.getElementById('cioNote').value = '';
+}
+document.getElementById('checkInBtn').onclick = () => doMovement(+1);
+document.getElementById('checkOutBtn').onclick = () => doMovement(-1);
+
+// ---- settings -------------------------------------------------------------
+function loadSettingsForm() {
+  document.getElementById('setSheetId').value = settings.sheetId;
+  document.getElementById('setInvTab').value = settings.invTab;
+  document.getElementById('setAlertEnabled').value = settings.alertEnabled;
+  document.getElementById('setSender').value = settings.sender;
+  document.getElementById('setAppPw').value = settings.appPw;
+  document.getElementById('setRecipients').value = settings.recipients;
+}
+document.getElementById('saveSettingsBtn').onclick = () => {
+  settings = {
+    sheetId: document.getElementById('setSheetId').value.trim(),
+    invTab: document.getElementById('setInvTab').value.trim(),
+    alertEnabled: document.getElementById('setAlertEnabled').value,
+    sender: document.getElementById('setSender').value.trim(),
+    appPw: document.getElementById('setAppPw').value,
+    recipients: document.getElementById('setRecipients').value.trim(),
+  };
+  save(STORE.settings, settings); toast('Settings saved', '', 'ok');
+};
+document.getElementById('testEmailBtn').onclick = () => {
+  const to = document.getElementById('setRecipients').value.trim();
+  if (!to) { toast('Add a recipient first', '', 'danger'); return; }
+  toast('📧 Test alert sent', `Simulated email to ${to}`, 'ok');
+};
+
+// ---- boot -----------------------------------------------------------------
+loadSettingsForm();
+renderAll();
+</script>
+</body>
+</html>

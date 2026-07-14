@@ -1,0 +1,2246 @@
+[
+  {
+    "name": "Air Conditioner",
+    "supplier": "",
+    "code": "",
+    "quantity": 1,
+    "unit": "in shade",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "appliances"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Air Freshner",
+    "supplier": "Sams/Walmart",
+    "code": "",
+    "quantity": 6,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Alarm Clocks",
+    "supplier": "",
+    "code": "",
+    "quantity": 0,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Apple Juice",
+    "supplier": "Walmart/Sams",
+    "code": "",
+    "quantity": 1.5,
+    "unit": "cases",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "beverages"
+      },
+      {
+        "cat": "breakfast",
+        "sub": "food"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Apples",
+    "supplier": "Walmart/Sams",
+    "code": "",
+    "quantity": 0,
+    "unit": "5lb bags",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "food"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Ash Trays (12 per box)",
+    "supplier": "",
+    "code": "",
+    "quantity": 60,
+    "unit": "",
+    "minimum": 24,
+    "notes": "5 boxes",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "amenities"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Bag of Sugar",
+    "supplier": "Sams/Walmart",
+    "code": "",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "food"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Bananas",
+    "supplier": "Walmart/Sams",
+    "code": "",
+    "quantity": 0,
+    "unit": "bundles",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "food"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Bath Mats- 6 per pack",
+    "supplier": "Amtex",
+    "code": "1090920",
+    "quantity": 60,
+    "unit": "singles",
+    "minimum": 120,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Bath Towels- 3 per pack",
+    "supplier": "Amtex",
+    "code": "1085640",
+    "quantity": 45,
+    "unit": "singles",
+    "minimum": 210,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Bed Bug Spray",
+    "supplier": "",
+    "code": "",
+    "quantity": 0,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Bottle of Alcohol (Used to sanitize lobby counters and key cards)",
+    "supplier": "Walmart/Sams",
+    "code": "",
+    "quantity": 0,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "front lobby",
+        "sub": "guest supplies"
+      },
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      }
+    ],
+    "location": "Front Lobby"
+  },
+  {
+    "name": "Brooms",
+    "supplier": "",
+    "code": "",
+    "quantity": 2,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "front lobby",
+        "sub": ""
+      },
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      }
+    ],
+    "location": "Front Lobby"
+  },
+  {
+    "name": "Clorox",
+    "supplier": "Walmart/Sams",
+    "code": "",
+    "quantity": 3,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      },
+      {
+        "cat": "laundry",
+        "sub": ""
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "Clorox Bleach jug",
+    "supplier": "sams/walmart",
+    "code": "",
+    "quantity": 2,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      },
+      {
+        "cat": "laundry",
+        "sub": ""
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "clorox spray fraganzia",
+    "supplier": "",
+    "code": "",
+    "quantity": 5,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      },
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "clorox wipes",
+    "supplier": "",
+    "code": "",
+    "quantity": 3,
+    "unit": "containers",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "front lobby",
+        "sub": ""
+      },
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      }
+    ],
+    "location": "Front Lobby"
+  },
+  {
+    "name": "Coffee (Maxwell House/Folgers) (Lobby Usage)",
+    "supplier": "Sams/Walmart",
+    "code": "",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "beverages"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Coffee Creamer Powder in Bulk Container (bottle filler)",
+    "supplier": "Sams",
+    "code": "",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "beverages"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Coffee Creamers (Refrigerated) (Lobby Usage) liquid",
+    "supplier": "Sams",
+    "code": "",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "beverages"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Coffee Filters",
+    "supplier": "Sams/Walmart",
+    "code": "",
+    "quantity": 0.5,
+    "unit": "sleeves",
+    "minimum": 3,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "beverages"
+      },
+      {
+        "cat": "breakfast",
+        "sub": "serveware"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Coffee Makers",
+    "supplier": "",
+    "code": "",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Coffee Regular (200 per case)",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 1,
+    "unit": "boxes",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Condiments Package for coffee (Sugar, Creamer, Napkin, Stirrer) for rooms",
+    "supplier": "Guest Supply",
+    "code": "",
+    "quantity": 1,
+    "unit": "boxes",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "amenities"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Conditioner (288 per case)",
+    "supplier": "Amtex",
+    "code": "8399020",
+    "quantity": 3,
+    "unit": "cases",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Creamer Packets for lobby (1000 pkts) small pack",
+    "supplier": "Amtex",
+    "code": "539448",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "beverages"
+      },
+      {
+        "cat": "breakfast",
+        "sub": "condiments"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Cup lids- 1000 per box",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "serveware"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Decaf Coffee (200 per case)",
+    "supplier": "Amtex",
+    "code": "2402030",
+    "quantity": 1,
+    "unit": "packets",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "beverages"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Desk Chairs",
+    "supplier": "",
+    "code": "",
+    "quantity": 4,
+    "unit": "",
+    "minimum": 5,
+    "notes": "3 yellow - 1 black",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "furniture"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Do Not Disturb Signs (100 per box)",
+    "supplier": "Amtex",
+    "code": "8312232",
+    "quantity": 2.5,
+    "unit": "boxes",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "amenities"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Door locks",
+    "supplier": "",
+    "code": "",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Double A Batteries for door locks",
+    "supplier": "Sams/Walmart",
+    "code": "",
+    "quantity": 1,
+    "unit": "pack",
+    "minimum": 12,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Dustpans",
+    "supplier": "",
+    "code": "",
+    "quantity": 0,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      }
+    ],
+    "location": "Housekeeping"
+  },
+  {
+    "name": "Ecolab- Stainblaster- Power Pak Reclaim Multi-Purpose (12- 1.2lb bags)",
+    "supplier": "Guest Supply",
+    "code": "6100909",
+    "quantity": 0,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "laundry",
+        "sub": "stain treatment"
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "Ecolab® StainBlaster Enzyme Boost - Spray",
+    "supplier": "",
+    "code": "6101068",
+    "quantity": 6,
+    "unit": "spray bottle",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "laundry",
+        "sub": "stain treatment"
+      },
+      {
+        "cat": "laundry",
+        "sub": "supplies"
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "Ecolab® StainBlaster Enzyme Boost, 5 Quart,",
+    "supplier": "",
+    "code": "6101069",
+    "quantity": 1,
+    "unit": "quart bottle",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "laundry",
+        "sub": "stain treatment"
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "Ecolab® StainBlaster Makeup Remover",
+    "supplier": "Guest Supply",
+    "code": "6101072",
+    "quantity": 2,
+    "unit": "bottles",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "laundry",
+        "sub": "stain treatment"
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "Ecolab® StainBlaster reclaim powder",
+    "supplier": "",
+    "code": "6101068",
+    "quantity": 5,
+    "unit": "packets",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "laundry",
+        "sub": "stain treatment"
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "Fabric Softner (Snuggle/Downy)",
+    "supplier": "Walmart/Sams",
+    "code": "",
+    "quantity": 2,
+    "unit": "jug",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "laundry",
+        "sub": "detergents"
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "Face Plate For Room Phones",
+    "supplier": "Amtex",
+    "code": "3910095",
+    "quantity": 0,
+    "unit": "",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Facial Tissue (30 per box)",
+    "supplier": "Amtex",
+    "code": "2715065",
+    "quantity": 5,
+    "unit": "boxes",
+    "minimum": 12,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Febreze",
+    "supplier": "Sams/Walmart",
+    "code": "",
+    "quantity": 6,
+    "unit": "bottles",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      },
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Floor Cleaner (2 bags per box)",
+    "supplier": "Guest Supply",
+    "code": "6100035",
+    "quantity": 1,
+    "unit": "boxes",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      },
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Forks",
+    "supplier": "",
+    "code": "",
+    "quantity": 1.5,
+    "unit": "boxes",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "serveware"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Gloves (100 per box)",
+    "supplier": "Amazon",
+    "code": "",
+    "quantity": 2,
+    "unit": "pack",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "laundry",
+        "sub": "supplies"
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "Hairdryers",
+    "supplier": "",
+    "code": "",
+    "quantity": 6,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "amenities"
+      },
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Hand Towel - 6 per pack",
+    "supplier": "Amtex",
+    "code": "1085710",
+    "quantity": 0,
+    "unit": "singles",
+    "minimum": 140,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Heavy Duty Alkaline Bathroom Cleaner",
+    "supplier": "Guest Supply",
+    "code": "6110158",
+    "quantity": 6,
+    "unit": "boxes",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      },
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Ice Bucket Liners",
+    "supplier": "",
+    "code": "",
+    "quantity": 3,
+    "unit": "boxes",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "trash & liners"
+      },
+      {
+        "cat": "room",
+        "sub": "amenities"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Ice Buckets",
+    "supplier": "",
+    "code": "",
+    "quantity": 32,
+    "unit": "buckets",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "amenities"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Ironing Board Covers",
+    "supplier": "",
+    "code": "",
+    "quantity": 10,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "furniture"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Ironing Boards",
+    "supplier": "Consolidated Hospitality",
+    "code": "1126117",
+    "quantity": 5,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "furniture"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Irons",
+    "supplier": "Amtex",
+    "code": "4001016",
+    "quantity": 4,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Key Card Sleeves (500 per box)",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "front lobby",
+        "sub": "guest supplies"
+      }
+    ],
+    "location": "Front Lobby"
+  },
+  {
+    "name": "King Blanket",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 2,
+    "unit": "boxes",
+    "minimum": 90,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "King Fitted Sheets",
+    "supplier": "Amtex",
+    "code": "1185720",
+    "quantity": 36,
+    "unit": "",
+    "minimum": 120,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "King Flat Sheets",
+    "supplier": "Amtex",
+    "code": "1185640",
+    "quantity": 18,
+    "unit": "",
+    "minimum": 120,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "King Mattress Bug Projector",
+    "supplier": "",
+    "code": "",
+    "quantity": 20,
+    "unit": "",
+    "minimum": 80,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "King Mattress Pads",
+    "supplier": "",
+    "code": "",
+    "quantity": 13,
+    "unit": "",
+    "minimum": 80,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "King Mattress Protector",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 15,
+    "unit": "",
+    "minimum": 80,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "King White Top Sheet (Cummulus)",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 44,
+    "unit": "",
+    "minimum": 120,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Knives",
+    "supplier": "",
+    "code": "",
+    "quantity": 6,
+    "unit": "boxes",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": ""
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Large Trash Bags - 33x40 (250)",
+    "supplier": "Amtex",
+    "code": "3231020-CR",
+    "quantity": 2,
+    "unit": "cases",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "trash & liners"
+      }
+    ],
+    "location": "Housekeeping"
+  },
+  {
+    "name": "Large Trash Bags - 40X48 (250)",
+    "supplier": "Amtex",
+    "code": "1125171",
+    "quantity": 1,
+    "unit": "boxes",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "trash & liners"
+      }
+    ],
+    "location": "Housekeeping"
+  },
+  {
+    "name": "Laundry Detergent (5 gallon)",
+    "supplier": "Guest Supply",
+    "code": "6101849",
+    "quantity": 3,
+    "unit": "bucket",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "laundry",
+        "sub": "detergents"
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "laundry powder",
+    "supplier": "",
+    "code": "",
+    "quantity": 0,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "laundry",
+        "sub": "detergents"
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "Light Bulbs",
+    "supplier": "",
+    "code": "",
+    "quantity": 16,
+    "unit": "bulb",
+    "minimum": 24,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Luggage Racks",
+    "supplier": "",
+    "code": "1120156",
+    "quantity": 0,
+    "unit": "",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "furniture"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Lysol",
+    "supplier": "",
+    "code": "",
+    "quantity": 6,
+    "unit": "bottles",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      },
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Microwave",
+    "supplier": "Walmart",
+    "code": "",
+    "quantity": 0,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Moisturizer",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 0,
+    "unit": "cases",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Mops",
+    "supplier": "",
+    "code": "",
+    "quantity": 0,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      }
+    ],
+    "location": "Housekeeping"
+  },
+  {
+    "name": "Muffins",
+    "supplier": "Walmart/Sams",
+    "code": "",
+    "quantity": 0,
+    "unit": "boxes",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "food"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Murphy's oil",
+    "supplier": "",
+    "code": "",
+    "quantity": 2,
+    "unit": "bottles",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      },
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Napkins",
+    "supplier": "Sams/Walmart",
+    "code": "",
+    "quantity": 2.5,
+    "unit": "pack",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "serveware"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Oasis Pro Clean Refresher",
+    "supplier": "Guest Supply",
+    "code": "6101975",
+    "quantity": 4,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      },
+      {
+        "cat": "laundry",
+        "sub": ""
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "OdoBan",
+    "supplier": "Sams/Walmart",
+    "code": "",
+    "quantity": 0,
+    "unit": "bottle",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      },
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Orange Juice (24 bottles in a case)",
+    "supplier": "Walmart/Sams",
+    "code": "",
+    "quantity": 2,
+    "unit": "cases",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "beverages"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Oval Toliet Seats",
+    "supplier": "",
+    "code": "",
+    "quantity": 2,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Paper Bowls {Lobby Usage)",
+    "supplier": "",
+    "code": "",
+    "quantity": 0,
+    "unit": "sleeve",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "serveware"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Paper Plates (Lobby Usage)",
+    "supplier": "Walmart/Sams",
+    "code": "",
+    "quantity": 1,
+    "unit": "sleeve",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "serveware"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Paper Towels for the lobby bathroom (Tri-Fold)",
+    "supplier": "Sams",
+    "code": "",
+    "quantity": 0.5,
+    "unit": "packs",
+    "minimum": 210,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "front lobby",
+        "sub": ""
+      },
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      }
+    ],
+    "location": "Front Lobby"
+  },
+  {
+    "name": "Pepper",
+    "supplier": "Guest Supply",
+    "code": "#0079683",
+    "quantity": 1.5,
+    "unit": "Box",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "food"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Peppermints",
+    "supplier": "Sams/Walmart",
+    "code": "",
+    "quantity": 1.5,
+    "unit": "container",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "front lobby",
+        "sub": "guest supplies"
+      }
+    ],
+    "location": "Front Lobby"
+  },
+  {
+    "name": "peroxide",
+    "supplier": "Walmart/Sams",
+    "code": "",
+    "quantity": 1,
+    "unit": "bottles",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "laundry",
+        "sub": "stain treatment"
+      }
+    ],
+    "location": "Laundry"
+  },
+  {
+    "name": "Pillow 12 per Box",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 26,
+    "unit": "",
+    "minimum": 140,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Pillow Case Covers (The Pillow Protectors with zippers)",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 120,
+    "unit": "",
+    "minimum": 210,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Pillow Cases (72 per box) (12 per pack)",
+    "supplier": "Amtex",
+    "code": "1280820",
+    "quantity": 42,
+    "unit": "",
+    "minimum": 210,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Pool Towels- 6 per pack",
+    "supplier": "",
+    "code": "",
+    "quantity": 132,
+    "unit": "singles",
+    "minimum": 60,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      }
+    ],
+    "location": "Housekeeping"
+  },
+  {
+    "name": "Printer Cartridges",
+    "supplier": "",
+    "code": "",
+    "quantity": 1,
+    "unit": "containers",
+    "minimum": 3,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "front lobby",
+        "sub": "office"
+      }
+    ],
+    "location": "Front Lobby"
+  },
+  {
+    "name": "Queen Blanket 6 per Box",
+    "supplier": "",
+    "code": "",
+    "quantity": 2,
+    "unit": "boxes",
+    "minimum": 90,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Queen Fitted Sheets",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 23,
+    "unit": "",
+    "minimum": 120,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Queen Flat Sheets",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 31,
+    "unit": "",
+    "minimum": 120,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Queen Mattress Pads",
+    "supplier": "",
+    "code": "",
+    "quantity": 15,
+    "unit": "",
+    "minimum": 80,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Queen Mattress Protector",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 29,
+    "unit": "",
+    "minimum": 80,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Queen White Cumulus Top Blanket",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 37,
+    "unit": "",
+    "minimum": 90,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Refrigerators",
+    "supplier": "HD Supply",
+    "code": "550133",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Room Key Cards (250 per box)",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 2,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "amenities"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Room Phones",
+    "supplier": "Amtex",
+    "code": "3904060-AS",
+    "quantity": 7,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Room Recycle Cans",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 2,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "trash & liners"
+      },
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Room Trash Cans (14ct per box)",
+    "supplier": "Amtex",
+    "code": "3102120-BG",
+    "quantity": 14,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "trash & liners"
+      },
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Round Toliet Seats",
+    "supplier": "",
+    "code": "",
+    "quantity": 4,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Salt",
+    "supplier": "Guest Supply",
+    "code": "#0079682",
+    "quantity": 1.5,
+    "unit": "box",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "food"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Scrubbing Bubbles",
+    "supplier": "",
+    "code": "",
+    "quantity": 6,
+    "unit": "bottles",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      },
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Shower Curtains",
+    "supplier": "Amtex",
+    "code": "3440715",
+    "quantity": 30,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Small Trash Bags - 20x22 (2000)",
+    "supplier": "Amtex",
+    "code": "3211140-CL",
+    "quantity": 2,
+    "unit": "cases",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "trash & liners"
+      },
+      {
+        "cat": "room",
+        "sub": ""
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Smoke Detectors",
+    "supplier": "",
+    "code": "",
+    "quantity": 12,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Soap",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 1,
+    "unit": "boxes",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Spoons 600 per box",
+    "supplier": "",
+    "code": "",
+    "quantity": 1,
+    "unit": "box",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "serveware"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Spray Bottles",
+    "supplier": "Walmart/Sams",
+    "code": "",
+    "quantity": 4,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      }
+    ],
+    "location": "Housekeeping"
+  },
+  {
+    "name": "Stirrers (500 per box)",
+    "supplier": "Amtex",
+    "code": "2410070",
+    "quantity": 1,
+    "unit": "box",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "condiments"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Sugar Packets for lobby (2000 pkts)",
+    "supplier": "Amtex",
+    "code": "539448",
+    "quantity": 1.5,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "condiments"
+      },
+      {
+        "cat": "breakfast",
+        "sub": "food"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Televisions",
+    "supplier": "",
+    "code": "",
+    "quantity": 5,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "appliances"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Toilet Paper (box)",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 3,
+    "unit": "boxes",
+    "minimum": 8,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Trays",
+    "supplier": "",
+    "code": "",
+    "quantity": 24,
+    "unit": "",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "amenities"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "TV Mounts",
+    "supplier": "",
+    "code": "",
+    "quantity": 3,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "furniture"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Twin Mattress Protector",
+    "supplier": "",
+    "code": "",
+    "quantity": 20,
+    "unit": "",
+    "minimum": 80,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bedding"
+      },
+      {
+        "cat": "room",
+        "sub": "bedding"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Unwrapped Cups-600 per box",
+    "supplier": "Amtex",
+    "code": "",
+    "quantity": 2,
+    "unit": "boxes",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "serveware"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Vacuum Cleaners",
+    "supplier": "",
+    "code": "",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      }
+    ],
+    "location": "Housekeeping"
+  },
+  {
+    "name": "waffle premix",
+    "supplier": "Golden Waffle",
+    "code": "",
+    "quantity": 8,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "food"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "waffle syrup",
+    "supplier": "",
+    "code": "",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 4,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "breakfast",
+        "sub": "food"
+      }
+    ],
+    "location": "Breakfast"
+  },
+  {
+    "name": "Wash Cloths- 24 per pack",
+    "supplier": "",
+    "code": "",
+    "quantity": 0,
+    "unit": "singles",
+    "minimum": 210,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "bathroom supplies"
+      },
+      {
+        "cat": "room",
+        "sub": "bathroom"
+      }
+    ],
+    "location": "Room"
+  },
+  {
+    "name": "Water Bottle for Water machine",
+    "supplier": "",
+    "code": "",
+    "quantity": 1.5,
+    "unit": "",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "front lobby",
+        "sub": "guest supplies"
+      }
+    ],
+    "location": "Front Lobby"
+  },
+  {
+    "name": "Windex",
+    "supplier": "Walmart/Sams",
+    "code": "",
+    "quantity": 2,
+    "unit": "bottles",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "housekeeping",
+        "sub": "cleaning"
+      }
+    ],
+    "location": "Housekeeping"
+  },
+  {
+    "name": "Wrapped Cups- 500 per box",
+    "supplier": "Amtex",
+    "code": "8399496",
+    "quantity": 2,
+    "unit": "boxes",
+    "minimum": 5,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "front lobby",
+        "sub": "coffee service"
+      }
+    ],
+    "location": "Front Lobby"
+  },
+  {
+    "name": "Wyndham Laundry Bags- Plastic White ones for the rooms",
+    "supplier": "",
+    "code": "",
+    "quantity": 1,
+    "unit": "",
+    "minimum": 6,
+    "notes": "",
+    "tags": [
+      {
+        "cat": "room",
+        "sub": "amenities"
+      }
+    ],
+    "location": "Room"
+  }
+]

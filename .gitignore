@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Secrets / local config (never commit)
+client_secret*.json
+service_account*.json
+*-service-account*.json
+authorized_user.json
+config.json
+local_data.json
+.inventory_manager/
+*.key
+*.pem
+
+# AI/editor tooling (do not commit)
+.claude/
+CLAUDE.md
+.omc/
+.cursor/
+
+# OS
+.DS_Store
